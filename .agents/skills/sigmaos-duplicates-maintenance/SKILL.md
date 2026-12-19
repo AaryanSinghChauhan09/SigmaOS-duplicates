@@ -1,6 +1,6 @@
 ---
 name: sigmaos-duplicates-maintenance
-description: Maintain SigmaOS-duplicates (system): Component extracted from SigmaOS-system monolith
+description: "Maintain SigmaOS-duplicates (system): Component extracted from SigmaOS-system monolith"
 ---
 
 # SigmaOS-duplicates Maintenance & Parity Skill
