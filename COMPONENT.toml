@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-duplicates"
 description = "Component extracted from SigmaOS-system monolith"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = []
